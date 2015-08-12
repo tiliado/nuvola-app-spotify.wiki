@@ -40,5 +40,5 @@ HTML5 Audio volume works as expected. If Spotify creates a HTML5 Audio stream fo
 ### PulseAudio flat volumes
 
 * You can get your settings via command `grep flat-volumes /etc/pulse/* ~/.pulse/* 2>/dev/null`. If output is empty, flat volumes are enabled.
-* Set `flat-volumes = yes` (without a semicolon `;` at the beginning of the line) in `/etc/pulse/daemon.conf` to enable flat volumes.
-* Set `flat-volumes = no` (without a semicolon `;` at the beginning of the line) in `/etc/pulse/daemon.conf` to disable flat volumes.
+* Set `flat-volumes = yes` (without a semicolon `;` at the beginning of the line) in `/etc/pulse/daemon.conf` to enable flat volumes. Restart PulseAudio or reboot to apply changes.
+* Set `flat-volumes = no` (without a semicolon `;` at the beginning of the line) in `/etc/pulse/daemon.conf` to disable flat volumes. Restart PulseAudio or reboot to apply changes.
