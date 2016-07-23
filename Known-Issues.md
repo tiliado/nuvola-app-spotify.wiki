@@ -1,6 +1,15 @@
 This page describes long time issues that have not been fixed yet and often require fixing a third-party library first.
 
+* [Spotify cannot connect behind HTTP proxy with old WebKitGTK and LibSoup releases](#spotify-cannot-connect-behind-http-proxy-with-old-webkitgtk-and-libsoup-releases)
 * [Spotify Ads are louder than actual songs](#user-content-spotify-ads-are-louder-than-actual-songs)
+
+Spotify cannot connect behind HTTP proxy with old WebKitGTK and LibSoup releases
+--------------------------------------------------------------------------------
+
+* **Status:** Fixed in the upstream releases of WebKitGTK 2.8 and LibSoup 2.50.
+* **Nuvola Player bug report:** [nuvola-app-spotify #13](https://github.com/tiliado/nuvola-app-spotify/issues/13) 
+
+Spotify uses the WebSockets technology. Unfortunately, this technology doesn't work behind HTTP proxy in older versions of WebKitGTK+ and libsoup libraries. **The issue seems to be fixed in libsoup 2.50 and WebKitGTK+ 2.8**. Please upgrade your libraries if you need proxy support for Spotify. This may require an upgrade to a new release of your linux distribution.
 
 Spotify Ads are louder than actual songs
 -----------------------------------------
